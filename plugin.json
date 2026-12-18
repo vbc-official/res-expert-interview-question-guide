@@ -1,0 +1,17 @@
+{
+  "name": "res-expert-interview-question-guide",
+  "displayName": "Preparing High-Leverage Questions for Domain Expert Interviews (Chuẩn bị bộ câu hỏi đòn bẩy cao cho phỏng vấn chuyên gia)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/res-expert-interview-question-guide",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Preparing High-Leverage Questions for Domain Expert Interviews | Chuẩn bị bộ câu hỏi đòn bẩy cao cho phỏng vấn chuyên gia - Thiết kế kịch bản phỏng vấn có cấu trúc",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply res-expert-interview-question-guide (Chuẩn bị bộ câu hỏi đòn bẩy cao cho phỏng vấn chuyên gia) to my current task",
+    "Validate inputs and checklist for res-expert-interview-question-guide"
+  ]
+}
